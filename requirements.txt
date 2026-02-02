@@ -1,0 +1,13 @@
+ipykernel
+langchain
+langgraph
+langchain_groq
+langchain_core
+langchain_community
+tavily-python 
+psycopg[binary,pool] 
+python-dotenv
+langgraph-checkpoint-postgres
+pandas
+openpyxl
+psycopg2
